@@ -17,7 +17,7 @@ A clean, modern, pure-Go QR code generator for **Go** and **Laravel for Go** (`g
 ## Installation
 
 ```bash
-go get github.com/Linkxtr/laravel-qrcode-go@v0.1.0
+go get github.com/Linkxtr/laravel-qrcode-go@v1.0.0
 ```
 
 ---
