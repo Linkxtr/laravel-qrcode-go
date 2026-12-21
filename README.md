@@ -1,7 +1,6 @@
 # laravel-qrcode-go
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/Linkxtr/laravel-qrcode-go.svg)](https://pkg.go.dev/github.com/Linkxtr/laravel-qrcode-go)
-[![Go Report Card](https://goreportcard.com/badge/github.com/Linkxtr/laravel-qrcode-go)](https://goreportcard.com/report/github.com/Linkxtr/laravel-qrcode-go)
 [![GitHub Release](https://img.shields.io/github/v/release/Linkxtr/laravel-qrcode-go)](https://github.com/Linkxtr/laravel-qrcode-go/releases)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/Linkxtr/laravel-qrcode-go/1.x)](go.mod)
 [![License](https://img.shields.io/github/license/Linkxtr/laravel-qrcode-go)](LICENSE)
