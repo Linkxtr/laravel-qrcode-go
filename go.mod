@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/HugoSmits86/nativewebp v1.3.0
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
-	go.laravel.com v0.1.1
+	go.laravel.com v0.3.0
 	golang.org/x/image v0.48.0
 )
 
