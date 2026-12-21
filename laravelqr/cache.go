@@ -75,14 +75,14 @@ func GenerateDataCached(ctx context.Context, gen *qrcode.Generator, dt qrcode.Da
 
 func cacheGet(ctx context.Context, storeName, key string) (cachedQRCode, bool, error) {
 	if storeName != "" {
-		return cache.Named(ctx, storeName).Get[cachedQRCode](ctx, key)
+		return cache.Use(storeName).Get[cachedQRCode](ctx, key)
 	}
 	return cache.Get[cachedQRCode](ctx, key)
 }
 
 func cachePut(ctx context.Context, storeName, key string, entry cachedQRCode, ttl time.Duration) error {
 	if storeName != "" {
-		return cache.Named(ctx, storeName).Put(ctx, key, entry, ttl)
+		return cache.Use(storeName).Put(ctx, key, entry, ttl)
 	}
 	return cache.Put(ctx, key, entry, ttl)
 }
